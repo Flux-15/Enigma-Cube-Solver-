@@ -26,6 +26,8 @@ For an in-depth understanding, hardware assembly, and theoretical derivations, p
    - Step-by-step documentation on wiring the I2C connections between the ESP32 and PCA9685, managing external 5V power safely, and mapping the 8 servos to specific channels corresponding to the Front, Right, Back, and Left faces.
 3. **[Mathematical and Logical Foundations](./Mathematical_and_Logical_Foundations.pdf)**
    - Extremely detailed explanations covering Kociemba's Two-Phase Reduction Algorithm, the Inverse Kinematics used to bypass a Z-axis manipulator, and OpenCV HSV color space transformations.
+  
+   - **Hardware Credits**: The incredible ingenuity behind the 4-arm 3D printed mechanical assembly used in this project is credited to **[EmanGM's Arduino-RubikSolver](https://github.com/EmanGM/Arduino-RubikSolver)**.
 
 ---
 
