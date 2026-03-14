@@ -12,6 +12,8 @@ By having 4 static arms mapped to 4 faces of the cube (Front, Right, Back, Left)
 - **Microcontroller Firmware (C++ / ESP32)**: Driven by an ESP32 or compatible Arduino board, it takes incoming serial instructions and smoothly drives an Adafruit 16-channel PWM servo driver (PCA9685).
 - **Physical Build (3D CAD)**: Uses a FreeCAD-designed base, rack-and-pinion transmission mechanisms, and a clamping claw to securely grasp and rotate the cube faces.
 
+> **Hardware Credits**: The incredible ingenuity behind the 4-arm 3D printed mechanical assembly used in this project is credited to **[EmanGM's Arduino-RubikSolver](https://github.com/EmanGM/Arduino-RubikSolver)**.
+
 ---
 
 ## Detailed Documentation
